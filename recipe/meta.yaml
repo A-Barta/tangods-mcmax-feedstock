@@ -1,14 +1,13 @@
 {% set name = "tangods-mcmax" %}
-{% set version = "1.0.4" %}
-{% set python_min = "3.9" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.python.org/packages/source/{{ name[0] }}/{{ name }}/tangods_mcmax-{{ version }}.tar.gz
-  sha256: 2ed33fa5ec44b4b7796b3b4f979f9d8df96c3d129d10ebdb498b957da2386c51
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/tangods_mcmax-{{ version }}.tar.gz
+  sha256: 32e16feeee98194a92fc39d578e2567a9629f69df1d82dea06422f4295b1d939
 
 build:
   entry_points:
@@ -19,7 +18,7 @@ build:
 
 requirements:
   host:
-    - python {{ python_min }}
+    - python {{ python_min }}.*
     - setuptools
     - setuptools-scm
     - python-build
@@ -36,11 +35,11 @@ test:
     - pip check
     - McMaxTangoDs --help
   requires:
-    - python {{ python_min }}
+    - python {{ python_min }}.*
     - pip
 
 about:
-  home: https://pypi.org/project/tangods-mcmax/
+  home: https://gitlab.com/tango-bartalesi/mc-max-tango-device-server
   summary: A tango device server to control the microcontrollers in the project MC-MAX
   license: GPL-3.0-or-later
   license_file: LICENSE
