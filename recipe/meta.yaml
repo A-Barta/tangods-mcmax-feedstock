@@ -1,5 +1,5 @@
 {% set name = "tangods-mcmax" %}
-{% set version = "1.1.1" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/tangods_mcmax-{{ version }}.tar.gz
-  sha256: 6431f3b0afe9842d007ac201707e43322996ed9b0fc5b235e9c4f751578b02bc
+  sha256: b2ee4286c7795b75f6a79b06332bf0b84622528cf57d9886d6ff84a7fc79cb7e
 
 build:
   entry_points:
